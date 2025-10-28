@@ -1,0 +1,285 @@
+/* Paleta de Cores */
+:root {
+    --dark-purple: #4A148C; /* Cor do cabeçalho e títulos */
+    --medium-purple: #6A1B9A; /* Variação de roxo */
+    --light-purple: #EDE7F6; /* Cor de fundo suave */
+    --orange: #FFA000; /* Cor dos botões */
+    --dark-gray: #424242; /* Cor de texto principal */
+    --light-gray: #F5F5F5; /* Cor de fundo dos cards */
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--light-purple);
+    color: var(--dark-gray);
+}
+
+header {
+    background-color: var(--dark-purple);
+    color: var(--white);
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    color: var(--dark-purple);
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--dark-gray);
+}
+
+.products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--light-gray);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 30%;
+    min-width: 280px;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 100%;
+    height: 180px; /* Altura fixa para todas as imagens */
+    object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: var(--dark-purple);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1rem;
+    color: var(--dark-gray);
+    margin-bottom: 20px;
+}
+
+.card button {
+    background-color: var(--orange);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #E69100;
+}
+
+.contact-form,
+.privacy-policy,
+.personal-presentation,
+.project-contribution {
+    padding: 60px;
+}
+
+.contact-form h1,
+.privacy-policy h1,
+.personal-presentation h1,
+.project-contribution h1 {
+    color: var(--dark-purple);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button[type="submit"] {
+    background-color: var(--orange);
+    color: var(--white);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: #E69100;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: var(--dark-purple);
+    color: var(--white);
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin-bottom: 10px;
+    }
+
+    .products .card {
+        width: 100%;
+    }
+}
+
+/* Removemos seus estilos genéricos 'img' e mantemos apenas o 'img:hover' */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Estilos gerais para a seção de apresentação */
+.personal-presentation {
+    text-align: left;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.personal-presentation h1, .personal-presentation h2 {
+    color: #333;
+}
+
+.personal-presentation p {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* ------------------------------------------------ */
+/* --- ESTILOS PARA ALINHAR IMAGEM E TEXTO LADO A LADO (FLEXBOX) --- */
+/* ------------------------------------------------ */
+
+.apresentacao-cabecalho {
+    /* ATIVA O FLEXBOX: alinha os elementos filhos (imagem e texto) horizontalmente */
+    display: flex;
+    
+    /* ALINHAMENTO: Coloca a imagem e o texto no topo da linha */
+    align-items: flex-start;
+    
+    /* ESPAÇAMENTO: Adiciona espaço entre a imagem e o texto */
+    gap: 30px; 
+    
+    /* Separa do restante do conteúdo da seção */
+    margin-bottom: 40px; 
+}
+
+.profile-photo {
+    /* Definição de tamanho para a imagem no Flexbox */
+    max-width: 250px; 
+    flex-shrink: 0; /* Impede que a imagem encolha, mantendo o tamanho */
+    height: auto;
+    
+    /* Seus estilos visuais existentes, ajustados: */
+    width: 250px;
+    border-radius: 12px;
+    border: 3px solid #ccc; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+    /* Remove a margem automática para que o Flexbox controle o posicionamento */
+    margin: 0; 
+}
+
+.apresentacao-texto-inicial {
+    /* Permite que esta seção de texto ocupe o espaço restante */
+    flex-grow: 1;
+}
+
+/* Garante que o título inicial fique no topo, sem margem superior grande */
+.apresentacao-texto-inicial h1 {
+    margin-top: 0;
+}
+
+/* ------------------------------------------------ */
+/* --- RESPONSIVIDADE ESPECÍFICA PARA A APRESENTAÇÃO --- */
+/* ------------------------------------------------ */
+@media (max-width: 650px) {
+    .apresentacao-cabecalho {
+        /* Muda a direção do Flexbox para empilhar: IMAGEM EM CIMA DO TEXTO */
+        flex-direction: column;
+        
+        /* Centraliza os itens quando empilhados */
+        align-items: center; 
+        
+        gap: 20px;
+    }
+}
+
+
+
